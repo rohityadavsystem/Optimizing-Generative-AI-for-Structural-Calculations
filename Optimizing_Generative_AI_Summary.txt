@@ -1,0 +1,33 @@
+======================================================================
+OPTIMIZING GENERATIVE AI FOR STRUCTURAL CALCULATIONS — SUMMARY
+======================================================================
+
+Tools Evaluated : ChatGPT-4  ·  SkyCiv  ·  SAP2000  ·  Microsoft Excel
+Questions       : 20 questions across 4 difficulty levels (Easy–Expert)
+Year            : 2025
+
+----------------------------------------------------------------------
+OVERALL ACCURACY
+----------------------------------------------------------------------
+  SAP2000    — 100%  (best; full Eurocode 3 compliance)
+  SkyCiv     — 99%   (excellent; minor gap at Expert level)
+  Excel      — 91%   (reliable for standard calculations)
+  ChatGPT-4  — 63%   (inconsistent; fails at Expert level)
+
+----------------------------------------------------------------------
+KEY FINDINGS
+----------------------------------------------------------------------
+  • SAP2000 & SkyCiv are the only tools fully Eurocode 3 compliant.
+  • ChatGPT-4 gave different answers on 7/20 questions across 3 runs.
+  • ChatGPT-4 error breakdown: 25% correct, 35% partial, 20% wrong
+    formula, 20% other errors.
+
+----------------------------------------------------------------------
+RECOMMENDATIONS
+----------------------------------------------------------------------
+  1. Use SAP2000 or SkyCiv for all professional/code-compliant design.
+  2. Use Excel for simple, well-validated calculations only.
+  3. Use ChatGPT-4 for concept exploration and prelim estimates only.
+  4. Always verify AI-generated results against a reference tool.
+
+======================================================================

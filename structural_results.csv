@@ -1,0 +1,25 @@
+Question,Description,Result,Units
+E1,Tensile Stress,200.0,MPa
+E2,Elongation,2.0,mm
+E3,Max BM UDL,45.0,kNm
+E4,Max Shear,30.0,kN
+E5,Point Load BM,20.0,kNm
+M1,Section Modulus,666.67,cm³
+M2,Moment Resistance,183.43,kNm
+M3,Deflection,0.62,mm
+M4,Bolt Shear Stress,159.15,MPa
+M5,RA,41.25,kN
+M5,RB,38.75,kN
+H1,Three Moment Equation,44.4,kNm
+H2,Fixed End Moment,80.0,kNm
+H2,Midspan Moment,40.0,kNm
+H3,Euler Buckling,5204.67,kN
+H4,Sigma Max,31.25,MPa
+H4,Sigma Min,-6.25,MPa
+H5,Max Shear Stress,29.84,MPa
+H5,Angle of Twist,0.8,deg
+X1,Utilisation,36,%
+X2,Buckling Check,PASS,
+X3,Plastic Moment,172.7,kNm
+X4,Weld Capacity,280.0,kN
+X5,Bolt Capacity,464.33,kN
